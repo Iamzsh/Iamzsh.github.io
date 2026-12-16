@@ -13,7 +13,6 @@ excerpt: "Shiheng Zhao studies the mechanics of soft and living matter, includin
   <h1 id="home-title">Shiheng Zhao</h1>
   <div class="home-profile__intro">
     <p>I am a PhD student at the <a href="https://www.pks.mpg.de/">Max Planck Institute for the Physics of Complex Systems</a> in Dresden, working with <a href="https://www.pks.mpg.de/self-organization-of-multicellular-systems">Pierre A. Haas</a>.</p>
-    <p>Continuum mechanics helps explain how geometry, growth, and activity influence the way soft materials and living tissues change shape.</p>
   </div>
   <div class="home-profile__contact" aria-label="Contact and academic profiles">
     <a href="mailto:zhao@pks.mpg.de">Email</a>

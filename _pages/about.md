@@ -12,7 +12,7 @@ body_class: page-about
     <p class="about-hero__role">Ph.D. student, Max Planck Institute for the Physics of Complex Systems</p>
     <p>I grew up in a small mountain village in the northern foothills of the <a href="https://en.wikipedia.org/wiki/Dabie_Mountains" target="_blank" rel="noopener">Dabie Mountains</a>. I enjoy natural landscapes and fishing.</p>
     <p>After high school, I spent seven years in Beijing, earning a B.S. in Engineering Mechanics and an M.S. in Applied Mechanics at China Agricultural University.</p>
-    <p>My Ph.D. with <a href="https://www.pks.mpg.de/self-organization-of-multicellular-systems" target="_blank" rel="noopener">Pierre Haas</a> in Dresden began in August 2023 and is due to finish in spring 2027.</p>
+    <p>My Ph.D. with <a href="https://www.pks.mpg.de/self-organization-of-multicellular-systems" target="_blank" rel="noopener">Pierre Haas</a> in Dresden began in August 2023. I plan to graduate in spring 2027.</p>
     <p>Feel free to get in touch by email to discuss the research.</p>
   </div>
   <div class="about-side">
