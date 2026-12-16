@@ -10,10 +10,10 @@ body_class: page-about
     <p class="eyebrow">About me</p>
     <h1 id="about-title">Shiheng Zhao</h1>
     <p class="about-hero__role">Ph.D. student, Max Planck Institute for the Physics of Complex Systems</p>
-    <p>I grew up in a small mountain village on the northern foothills of the <a href="https://en.wikipedia.org/wiki/Dabie_Mountains" target="_blank" rel="noopener">Dabie Mountains</a>. I enjoy natural landscapes, fishing, and spending time with cats and dogs.</p>
-    <p>After finishing high school, I moved to Beijing, where I studied and lived for seven years. I received my B.S. in Engineering Mechanics and M.S. in Applied Mechanics from China Agricultural University. In August 2023, I came to Dresden to begin my Ph.D. research with <a href="https://www.pks.mpg.de/self-organization-of-multicellular-systems" target="_blank" rel="noopener">Pierre Haas</a>.</p>
-    <p>I plan to graduate in spring 2027.</p>
-    <p>If you are interested in my research, you are welcome to send me an email.</p>
+    <p>I grew up in a small mountain village in the northern foothills of the <a href="https://en.wikipedia.org/wiki/Dabie_Mountains" target="_blank" rel="noopener">Dabie Mountains</a>. I enjoy natural landscapes and fishing.</p>
+    <p>After high school, I spent seven years in Beijing, earning a B.S. in Engineering Mechanics and an M.S. in Applied Mechanics at China Agricultural University.</p>
+    <p>My Ph.D. with <a href="https://www.pks.mpg.de/self-organization-of-multicellular-systems" target="_blank" rel="noopener">Pierre Haas</a> in Dresden began in August 2023 and is due to finish in spring 2027.</p>
+    <p>Feel free to get in touch by email to discuss the research.</p>
   </div>
   <div class="about-side">
     <figure class="about-portrait">

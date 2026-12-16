@@ -4,19 +4,19 @@ title: "Research"
 permalink: /research/
 body_class: page-research
 elastic_demo: true
-excerpt: "Questions about active elasticity, tissue deformation, geometry and buckling, and elastic waves, with illustrations from my research."
+excerpt: "The mechanics of soft and living matter, from odd elasticity and tissue deformation to buckling on curved surfaces and elastic waves in metamaterials."
 ---
 
 <div class="research-page">
   <header class="research-intro">
     <h1>Research</h1>
-    <p>I use continuum mechanics to understand how soft and living matter deforms. I am interested in how activity, geometry, and forces combine to determine the shapes materials adopt and the instabilities they undergo.</p>
+    <p>What determines the shape a material takes under load, and when does that shape become unstable? Continuum mechanics relates the deformation of living tissues and active solids to their geometry, the loads they bear, and the forces they generate internally.</p>
   </header>
 
   <section class="research-topic" aria-labelledby="active-title">
     <div class="research-topic__copy">
       <h2 id="active-title">Elasticity beyond equilibrium</h2>
-      <p>I study the mechanics of nonequilibrium solids, with a focus on odd elasticity and large deformations. I am interested in how activity changes the response to loading: which shapes become possible, which instabilities survive, and how the answer differs between two and three dimensions.</p>
+      <p>Odd elasticity can make a square rotate under the same load that turns a passive square into a rectangle. How does activity change the shapes and instabilities that emerge at large deformations in two and three dimensions?</p>
     </div>
     <figure class="research-figure">
       <a class="research-figure__link" href="{{ '/images/research/odd-elasticity-response.png' | relative_url }}" aria-label="View the full-size passive and odd elasticity comparison">
@@ -29,7 +29,7 @@ excerpt: "Questions about active elasticity, tissue deformation, geometry and bu
   <section class="research-topic" aria-labelledby="tissues-title">
     <div class="research-topic__copy">
       <h2 id="tissues-title">How tissues deform</h2>
-      <p>I study how living tissues respond to forces and change shape during development. A tissue’s own mechanical properties matter, but so do the neighbouring tissues that push and pull on it. I use simple models to understand how these interactions combine with embryo geometry, from the response of hollow tissues to the coordinated deformation of a developing organ.</p>
+      <p>In a fruit fly embryo, the tissue that will form the hindgut changes from a ring to a keyhole shape. Simple models explore how this change depends on the tissue’s mechanical properties, forces from neighbouring tissues, and the geometry of the embryo. Related work examines how a hollow tissue such as a cyst responds to a local force.</p>
     </div>
     <figure class="research-figure">
       <a class="research-figure__link" href="{{ '/images/research/embryo-development-0-20min.png' | relative_url }}" aria-label="View the full-size embryo microscopy images at 0 and 20 minutes">
@@ -42,7 +42,7 @@ excerpt: "Questions about active elasticity, tissue deformation, geometry and bu
   <section class="research-topic" aria-labelledby="geometry-title">
     <div class="research-topic__copy">
       <h2 id="geometry-title">Geometry and instability</h2>
-      <p>Geometry changes the way elastic structures deform and become unstable. I study how curvature, confinement, and thickness alter familiar responses such as buckling and determine which shapes a structure can reach. I am also interested in when simple rod, plate, and shell models remain useful, and when stretching and bending can no longer be treated separately.</p>
+      <p>An elastic line confined to a curved surface can deviate from a geodesic even before compression. Curvature, confinement, and thickness all affect when a structure buckles and what shape it takes. For models of rods, plates, and shells, a central question is when stretching and bending must be treated together.</p>
     </div>
     <figure class="research-figure">
       <a class="research-figure__link" href="{{ '/images/research/curved-surface-buckling.png' | relative_url }}" aria-label="View the full-size curved-surface buckling figure">
@@ -55,7 +55,7 @@ excerpt: "Questions about active elasticity, tissue deformation, geometry and bu
   <section class="research-topic" aria-labelledby="waves-title">
     <div class="research-topic__copy">
       <h2 id="waves-title">Elastic waves and metamaterials</h2>
-      <p>My earlier work focused on elastic waves and mechanical metamaterials. A material’s structure and pre-deformation can control where waves go, how fast they move, and how they are polarized. These questions connect the mechanics of soft materials with the design of structures that guide or redirect elastic waves.</p>
+      <p>Stretching a soft fibre can change the speed of elastic waves travelling through it. Earlier work on mechanical metamaterials explored how the arrangement of a lattice can steer waves along curved paths and control their polarisation.</p>
     </div>
     <figure class="research-figure">
       <a class="research-figure__link" href="{{ '/images/research/elastic-waveguiding.jpg' | relative_url }}" aria-label="View the full-size elastic waveguiding figure">
